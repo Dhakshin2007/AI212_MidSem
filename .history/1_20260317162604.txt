@@ -1,0 +1,1 @@
+Develop a mini AI system that predicts the house predicts the house prices , using the predefined dataset and sckit learn model , exposes it via an API 

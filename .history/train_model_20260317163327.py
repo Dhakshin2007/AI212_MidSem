@@ -1,0 +1,6 @@
+import pandas as pd
+import numpy as np
+from scikit-learn import LinearRegression
+import joblib
+
+area = np.array[1000,1500,1800,2400,3000]

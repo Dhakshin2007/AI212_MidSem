@@ -1,0 +1,23 @@
+
+FROM python:3.9-slim
+
+# Install Node.js and npm
+RUN apt-get update && apt-get install -y nodejs npm
+
+# Set the working directory in the container
+WORKDIR /app
+
+# Copy the current directory contents into the container at /app
+COPY . .
+
+# Install Python dependencies
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Install Node.js dependencies
+RUN npm install
+
+# Expose ports for Flask (5000) and Express (3000)
+EXPOSE 5000 3000
+
+# Start both services
+CMD ["sh", "-c", "python main.py & node server.js"]

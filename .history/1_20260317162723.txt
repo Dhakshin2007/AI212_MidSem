@@ -1,0 +1,13 @@
+Develop a mini AI system that predicts the house predicts the house prices , using the predefined dataset and sckit learn model, 
+exposes it via an API and runs inside a docker
+
+for frontend
+the input is 
+1. area ( sqft )
+2. bedrooms
+3. bathrooms
+
+and a button predict and display predicted price also 
+
+
+for backend we use python
